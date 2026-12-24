@@ -157,7 +157,7 @@ def story():
         elif t >= 8.75:
             x, scale = big_x, 2
             if t < 9.05:
-                y, name = floor - 70 * (1 - (t - 8.75) / 0.3), "cat_fall"
+                y, name = floor - 6 * (1 - (t - 8.75) / 0.3), "cat_fall"
             elif t < 9.4:
                 name, start = "cat_land", 9.05
             elif t > 12.65:
@@ -186,7 +186,7 @@ def story():
             put(img, at("emote_alert", t), 318, floor - 88, (16, 32))
         if name == "cat_petted" and t < 12.3:
             put(img, at("emote_heart", t), big_x + 26, floor - 168, (16, 32), 2)
-        if name == "cat_confused":
+        if t > 13:
             put(img, at("emote_question", t), big_x + 18, floor - 86, (16, 32))
 
         if 4.0 < t < 8.2:
